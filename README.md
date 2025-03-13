@@ -7,3 +7,5 @@ Goals:
 - JSON storage, no DB.
 - Extensible modules, small steps per commit.
 
+
+- Add deployment notes later
