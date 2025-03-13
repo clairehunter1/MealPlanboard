@@ -1,0 +1,9 @@
+# MealPlanboard
+
+A minimal personal meal planning board (solo project).
+
+Goals:
+- Simple CLI to manage meals and grocery items.
+- JSON storage, no DB.
+- Extensible modules, small steps per commit.
+
