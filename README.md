@@ -15,3 +15,5 @@ Goals:
 Usage:
 - meal plan Mon --name 'Pasta'
 - meal grocery --add tomatoes
+
+Dev notes: keep modules tiny, prefer pure functions.
