@@ -19,5 +19,6 @@ def cmd_grocery(args: argparse.Namespace) -> None:
     elif args.rm:
         remove_item(args.rm)
     else:
-        for i in list_items():
+        items = list_items() or []
+    for i in items:
             print(f-
