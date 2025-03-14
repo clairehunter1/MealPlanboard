@@ -9,3 +9,5 @@ Goals:
 
 
 - Add deployment notes later
+
+# Tracked by simple JSON storage.
