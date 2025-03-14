@@ -11,3 +11,7 @@ Goals:
 - Add deployment notes later
 
 # Tracked by simple JSON storage.
+
+Usage:
+- meal plan Mon --name 'Pasta'
+- meal grocery --add tomatoes
