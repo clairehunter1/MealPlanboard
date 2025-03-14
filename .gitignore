@@ -1,1 +1,17 @@
-AGENTS.md
+# caches
+.DS_Store
+__pycache__/
+.env
+.venv
+*.pyc
+*.log
+.idea/
+.vscode/
+.eggs/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+coverage.xml
+.coverage
+4378-temp
